@@ -1,0 +1,2 @@
+Welcome to the rsm-application wiki!
+ wiki: permet que sur un depo d'ajouter tout ensemble informations liés d' un projet
