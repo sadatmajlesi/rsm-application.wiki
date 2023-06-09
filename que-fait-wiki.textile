@@ -1,2 +1,3 @@
 Welcome to the rsm-application wiki!
  wiki: permet que sur un depo d'ajouter tout ensemble informations liés d' un projet
+vous pouvez aussi ajouter des éléments à droite etc il pouvait vraiment stocker beaucoup d'informations sur votre projet notamment sur des fonctionnalités précise et vous pouvez maintenir une documentation stable sur le wiki mais vous pouvez aussi très bien le faire directement dans repository c'est-à-dire avoir un dossier documentation vous avez un certain nombre de fichiers markdown à l'intérieur pouvez aussi le faire comme ça
